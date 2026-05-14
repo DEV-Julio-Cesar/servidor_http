@@ -1,0 +1,35 @@
+### ============================================
+### ARQUIVO DE TESTES PARA O SERVIDOR HTTP
+### ============================================
+### Use a extensão REST Client no VS Code para executar esses testes
+### Ou use ferramentas como Postman, Insomnia ou curl
+
+### TESTE 1: GET / - Página inicial
+GET http://localhost:3000/
+###
+
+### TESTE 2: GET /cadastro - Formulário de cadastro
+GET http://localhost:3000/cadastro
+###
+
+### TESTE 3: POST /aluno - Cadastrar um aluno
+POST http://localhost:3000/aluno
+Content-Type: application/x-www-form-urlencoded
+
+matricula=2024001&nome=João da Silva&telefone=(11) 98765-4321&email=joao.silva@email.com&curso=Desenvolvimento de Sistemas
+###
+
+### TESTE 4: POST /aluno - Cadastrar outro aluno
+POST http://localhost:3000/aluno
+Content-Type: application/x-www-form-urlencoded
+
+matricula=2024002&nome=Maria Santos&telefone=(11) 91234-5678&email=maria.santos@email.com&curso=Redes de Computadores
+###
+
+### TESTE 5: GET /alunos/json - Listar todos os alunos em JSON
+GET http://localhost:3000/alunos/json
+###
+
+### TESTE 6: Rota inexistente (deve retornar 404)
+GET http://localhost:3000/rota-inexistente
+###
